@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I am Rufus Sandrapati
 
-<!--
-**Rufus9640/Rufus9640** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst at Cognizant | SQL, KPI Dashboards, Oracle Analytics (OAC, OAS, FDI) | AI Agents**
 
-Here are some ideas to get you started:
+Hyderabad, India | Open to Data Analyst and Product Analyst roles | Open to relocate anywhere
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I am a Data Analyst with 1.5 years of full-time experience at Cognizant, working with banking data. I build SQL based KPI dashboards, work on data modelling and validation, and automate recurring reporting so teams spend less time on manual updates and more time on decisions.
+
+My recent work includes proof of concepts with Oracle Analytics Cloud (OAC) AI agents, Fusion Data Intelligence (FDI) prebuilt agents, and AI Agent Studio. I have also worked on data flows that move data from Oracle Fusion to Autonomous Data Warehouse (ADW), then through AI Data Platform (AIDP) silver and gold layers, and finally into OAC for reporting and analysis.
+
+I like clear metrics, clean data models, and dashboards that answer a business question in seconds.
+
+## What I Do
+
+- Build KPI dashboards and reports for banking stakeholders
+- Write and optimize SQL for analysis, validation, and reporting
+- Model data for reliable and repeatable analytics
+- Validate data quality and reconcile numbers across sources
+- Automate recurring reports and manual data checks
+- Explore AI agents in OAC, FDI, and AI Agent Studio for faster insight delivery
+
+## Skills
+
+| Area | Tools and Skills |
+| --- | --- |
+| Languages and Analysis | SQL, Python |
+| Spreadsheets | Microsoft Excel, Google Sheets |
+| Oracle Analytics | Oracle Analytics Cloud (OAC), Oracle Analytics Server (OAS), Fusion Data Intelligence (FDI) |
+| Data Integration | Oracle Data Integrator (ODI) |
+| Data Platforms | Oracle Fusion, Autonomous Data Warehouse (ADW), AI Data Platform (AIDP) |
+| AI | OAC AI agents, FDI prebuilt agents, AI Agent Studio |
+
+## Certifications
+
+- Oracle Analytics Cloud (OAC) 2025
+- Oracle Data Integrator (ODI)
+- Fusion Data Intelligence (FDI)
+- Oracle Cloud Infrastructure (OCI) AI
+
+## Education
+
+**BTech in Computer Science and Engineering, 2025**
+GMR Institute of Technology (GMRIT)
+
+## Featured Work
+
+My pinned repositories below include projects in e-commerce analytics, customer churn, sales forecasting, HR analytics, SQL analysis, and data analysis with Python.
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/rufus-sandrapati](https://www.linkedin.com/in/rufus-sandrapati)
+- Kaggle: [kaggle.com/rufussandrapati](https://www.kaggle.com/rufussandrapati)
+- Email: [sandrapati.rufus@gmail.com](mailto:sandrapati.rufus@gmail.com)
+
+I am open to Data Analyst and Product Analyst opportunities and I am open to relocate anywhere. Feel free to reach out on LinkedIn or by email.
