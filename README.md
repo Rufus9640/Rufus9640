@@ -42,11 +42,12 @@ I like clear metrics, clean data models, and dashboards that answer a business q
 ## Education
 
 **BTech in Computer Science and Engineering, 2025**
+
 GMR Institute of Technology (GMRIT)
 
 ## Featured Work
 
-My pinned repositories below include projects in e-commerce analytics, customer churn, sales forecasting, HR analytics, SQL analysis, and data analysis with Python.
+My pinned repositories below include work on governed OAC AI agents, OAC sales and profitability analysis, Oracle data engineering, ODI, and OAC data visualization. Start with [governed-oac-order-management-ai-agent](https://github.com/Rufus9640/governed-oac-order-management-ai-agent) and [oac-sales-profitability-analysis](https://github.com/Rufus9640/oac-sales-profitability-analysis).
 
 ## Contact
 
